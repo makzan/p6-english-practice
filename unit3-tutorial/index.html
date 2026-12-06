@@ -272,38 +272,38 @@
       pool:["insurance agent","lawyer","dealer","real estate agent","accountant","manager"] }
   ];
 
-  // Section B — options follow the printed paper; correct = all options that occur in BrE pronunciation of the word
+  // Section B — one correct IPA for the UNDERLINED letters only (paper options unchanged)
   var B = [
     { id:"B1", word:"October", under:"o", display:"Oct<span class=\"under\">o</span>ber",
-      opts:["/e/","/əʊ/","/ʌ/"], correct:["/əʊ/"], speak:"October",
-      tip:"October（/ɒkˈtəʊbə/）入面，劃底嘅 o 係 /əʊ/。三個選項入面得 /əʊ/ 出現。" },
+      opts:["/e/","/əʊ/","/ʌ/"], correct:"/əʊ/", speak:"October",
+      tip:"劃線嘅係第二個 o（-to-），讀 /əʊ/（好似 go），唔係 /e/ 或 /ʌ/。" },
     { id:"B2", word:"sunshine", under:"sh", display:"sun<span class=\"under\">sh</span>ine",
-      opts:["/tʃ/","/ʃ/","/s/"], correct:["/ʃ/","/s/"], speak:"sunshine",
-      tip:"sunshine（/ˈsʌnʃaɪn/）有 /s/（sun-）同 /ʃ/（sh）。冇 /tʃ/（ch 音）。要兩個都揀。" },
+      opts:["/tʃ/","/ʃ/","/s/"], correct:"/ʃ/", speak:"sunshine",
+      tip:"劃線 sh 讀 /ʃ/（好似 she），唔係 /tʃ/（ch）或字頭嗰個 /s/（s 冇劃線）。" },
     { id:"B3", word:"looking", under:"oo", display:"l<span class=\"under\">oo</span>king",
-      opts:["/ʊ/","/uː/","/e/"], correct:["/ʊ/"], speak:"looking",
-      tip:"looking 嘅 oo 係短音 /ʊ/（好似 book），唔係 /uː/（too）亦唔係 /e/。" },
+      opts:["/ʊ/","/uː/","/e/"], correct:"/ʊ/", speak:"looking",
+      tip:"劃線 oo 係短音 /ʊ/（好似 book / look），唔係 /uː/（too）或 /e/。" },
     { id:"B4", word:"emergency", under:"e", display:"<span class=\"under\">e</span>mergency",
-      opts:["/ə/","/ɪ/","/ɜː/"], correct:["/ə/","/ɪ/","/ɜː/"], speak:"emergency",
-      tip:"emergency（/ɪˈmɜːdʒənsi/）三個音都有：開頭 /ɪ/、重音 /ɜː/、同埋 /ə/。三個都要揀。" },
+      opts:["/ə/","/ɪ/","/ɜː/"], correct:"/ɪ/", speak:"emergency",
+      tip:"劃線係開頭嗰個 e。emergency 讀 /ɪˈmɜːdʒənsi/，開頭係 /ɪ/，唔係 /ə/ 或後面嘅 /ɜː/。" },
     { id:"B5", word:"more", under:"ore", display:"m<span class=\"under\">ore</span>",
-      opts:["/ɔː/","/uː/","/ɑː/"], correct:["/ɔː/"], speak:"more",
-      tip:"more 係長音 /ɔː/，唔係 /uː/ 或 /ɑː/。" },
+      opts:["/ɔː/","/uː/","/ɑː/"], correct:"/ɔː/", speak:"more",
+      tip:"劃線 ore 讀長音 /ɔː/，唔係 /uː/ 或 /ɑː/。" },
     { id:"B6", word:"third", under:"ir", display:"th<span class=\"under\">ir</span>d",
-      opts:["/ð/","/ɜː/","/ʒ/"], correct:["/ɜː/"], speak:"third",
-      tip:"third（/θɜːd/）劃底 ir 係 /ɜː/。選項入面嘅 /ð/（the 嘅 th）同 /ʒ/（vision）都唔啱。" },
+      opts:["/ð/","/ɜː/","/ʒ/"], correct:"/ɜː/", speak:"third",
+      tip:"劃線 ir 讀 /ɜː/（好似 bird），唔係 /ð/ 或 /ʒ/。" },
     { id:"B7", word:"jungle", under:"j", display:"<span class=\"under\">j</span>ungle",
-      opts:["/j/","/dʒ/","/θ/"], correct:["/dʒ/"], speak:"jungle",
-      tip:"jungle 開頭 j 係 /dʒ/（好似 job），唔係 /j/（yes）或 /θ/（think）。" },
+      opts:["/j/","/dʒ/","/θ/"], correct:"/dʒ/", speak:"jungle",
+      tip:"劃線 j 讀 /dʒ/（好似 job），唔係 /j/（yes）或 /θ/。" },
     { id:"B8", word:"feather", under:"er", display:"feath<span class=\"under\">er</span>",
-      opts:["/ə/","/e/","/æ/"], correct:["/ə/","/e/"], speak:"feather",
-      tip:"feather（/ˈfeðə/）有 /e/（fea-）同埋字尾 /ə/。冇 /æ/（cat）。兩個都要揀。" },
+      opts:["/ə/","/e/","/æ/"], correct:"/ə/", speak:"feather",
+      tip:"劃線係字尾 er，英式讀弱讀 /ə/，唔係 /e/（ea 冇劃線）或 /æ/。" },
     { id:"B9", word:"forgot", under:"o", display:"forg<span class=\"under\">o</span>t",
-      opts:["/ɔː/","/j/","/ɒ/"], correct:["/ɒ/"], speak:"forgot",
-      tip:"forgot 重音嗰個 o 係短音 /ɒ/（hot），唔係 /ɔː/（more）或 /j/。" },
+      opts:["/ɔː/","/j/","/ɒ/"], correct:"/ɒ/", speak:"forgot",
+      tip:"劃線係 -got 嗰個 o，短音 /ɒ/（好似 hot），唔係 /ɔː/ 或 /j/。" },
     { id:"B10", word:"doctor", under:"or", display:"doct<span class=\"under\">or</span>",
-      opts:["/ð/","/θ/","/ə/"], correct:["/ə/"], speak:"doctor",
-      tip:"doctor 字尾 -or 喺英式讀音係 /ə/（弱讀）。/ð/ 同 /θ/ 都唔喺呢個字入面。" }
+      opts:["/ð/","/θ/","/ə/"], correct:"/ə/", speak:"doctor",
+      tip:"劃線 or 喺英式 doctor 係弱讀 /ə/，唔係 /ð/ 或 /θ/。" }
   ];
 
   // Section C
@@ -327,7 +327,7 @@
 
   var MODES = {
     A: { icon:"✏️", name:"句子填充", desc:"用 word bank 填 Unit 3 句子。一次一題，撳字填空，唔使打字。", setup:true, pool:"A" },
-    B: { icon:"🔊", name:"讀音符號", desc:"睇劃底字母，揀出呢個字包含嘅所有正確音標（可以多過一個）。", setup:true, pool:"B" },
+    B: { icon:"🔊", name:"讀音符號", desc:"睇劃線字母，揀劃線部分嘅讀音（每題一個音標）。", setup:true, pool:"B" },
     C: { icon:"✅", name:"選擇題", desc:"三揀一，完成句子。", setup:true, pool:"C" },
     mix:{ icon:"🏆", name:"綜合闖關", desc:"混合句子填充、讀音符號同選擇題。", setup:true, pool:"mix" }
   };
@@ -340,13 +340,7 @@
   function pick(arr){ return arr[Math.floor(Math.random()*arr.length)]; }
   function show(id){ ["homeScreen","setupScreen","quizScreen","finishScreen"].forEach(function(s){ $(s).classList.toggle("hidden", s!==id); }); }
   function escapeHtml(s){ return String(s).replace(/[&<>"']/g, function(c){ return ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"})[c]; }); }
-  function sameSet(a,b){
-    if(a.length!==b.length) return false;
-    var aa=a.slice().sort(), bb=b.slice().sort();
-    for(var i=0;i<aa.length;i++) if(aa[i]!==bb[i]) return false;
-    return true;
-  }
-  function eqAns(got, want){
+function eqAns(got, want){
     var g=String(got).toLowerCase().replace(/\s+/g," ").trim();
     var w=String(want).toLowerCase().replace(/\s+/g," ").trim();
     if(g===w) return true;
@@ -488,43 +482,32 @@
   }
 
   function renderB(box, it){
-    var p=document.createElement("div"); p.className="prompt"; p.textContent="揀出呢個字包含嘅所有正確音標（可多選）：";
+    var p=document.createElement("div"); p.className="prompt"; p.textContent="揀劃線部分嘅讀音（每題揀一個）：";
     var w=document.createElement("div"); w.className="word"; w.innerHTML=it.display;
-    var h=document.createElement("div"); h.className="hint"; h.textContent="撳音標切換選取，揀晒啱嘅再按「提交」。";
+    var h=document.createElement("div"); h.className="hint"; h.textContent="只睇劃線嗰截字母，唔使揀成個字入面所有音。";
     box.appendChild(p); box.appendChild(w); box.appendChild(h);
     box.appendChild(speakBtn("🔊 聽讀音", it.speak));
     var row=document.createElement("div"); row.className="ipa-row";
-    var selected={};
     it.opts.forEach(function(sym){
       var b=document.createElement("button"); b.type="button"; b.className="ipa-opt"; b.textContent=sym;
-      b.addEventListener("click", function(){
-        if(b.disabled) return;
-        if(selected[sym]){ delete selected[sym]; b.classList.remove("on"); }
-        else { selected[sym]=1; b.classList.add("on"); }
-      });
+      b.addEventListener("click", function(){ judgeB(it, sym, row, b); });
       row.appendChild(b);
     });
     box.appendChild(row);
-    var go=document.createElement("button"); go.type="button"; go.className="btn-go"; go.textContent="提交 ✅";
-    go.addEventListener("click", function(){
-      var got=Object.keys(selected);
-      if(!got.length){ $("fb").className="fb bad"; $("fb").textContent="至少揀一個音標先提交呀！"; return; }
-      var ok=sameSet(got, it.correct);
-      var buttons=row.querySelectorAll(".ipa-opt");
-      for(var i=0;i<buttons.length;i++){
-        buttons[i].disabled=true;
-        var s=buttons[i].textContent;
-        var should=it.correct.indexOf(s)>=0;
-        var did=!!selected[s];
-        buttons[i].classList.remove("on");
-        if(should) buttons[i].classList.add("right");
-        else if(did) buttons[i].classList.add("wrong");
-      }
-      go.disabled=true;
-      settle(ok, "B", it, got);
-    });
-    box.appendChild(go);
     speak(it.speak);
+  }
+
+  function judgeB(it, picked, row, btn){
+    if(!S||!S.current) return;
+    var ok=picked===it.correct;
+    var buttons=row.querySelectorAll(".ipa-opt");
+    for(var i=0;i<buttons.length;i++){
+      buttons[i].disabled=true;
+      var s=buttons[i].textContent;
+      if(s===it.correct) buttons[i].classList.add("right");
+      else if(buttons[i]===btn && !ok) buttons[i].classList.add("wrong");
+    }
+    settle(ok, "B", it, picked);
   }
 
   function renderC(box, it){
@@ -586,8 +569,8 @@
         (picked && !eqAns(picked,it.answer) ? "<br>你揀咗："+escapeHtml(String(picked)) : "");
     }
     if(sec==="B"){
-      return "正確音標：<b>"+escapeHtml(it.correct.join("　"))+"</b>。<br>"+it.tip+
-        (picked && picked.length ? "<br>你揀咗："+escapeHtml(picked.join("　")) : "");
+      return "劃線部分「"+escapeHtml(it.under)+"」嘅讀音係 <b>"+escapeHtml(it.correct)+"</b>。<br>"+it.tip+
+        (picked && picked!==it.correct ? "<br>你揀咗："+escapeHtml(String(picked)) : "");
     }
     return "正確係 <b>"+escapeHtml(it.answer)+"</b>。<br>"+it.tip+
       (picked && picked!==it.answer ? "<br>你揀咗："+escapeHtml(String(picked)) : "");
@@ -613,7 +596,7 @@
         if(!found) return;
         var li=document.createElement("li");
         if(kind==="A") li.innerHTML="<b>"+escapeHtml(found.answer)+"</b><br>"+escapeHtml(found.before)+"______"+escapeHtml(found.after);
-        else if(kind==="B") li.innerHTML="<b>"+escapeHtml(found.word)+"</b> → "+escapeHtml(found.correct.join(" "));
+        else if(kind==="B") li.innerHTML="<b>"+escapeHtml(found.word)+"</b>（劃線 "+escapeHtml(found.under)+"）→ "+escapeHtml(found.correct);
         else li.innerHTML="<b>"+escapeHtml(found.answer)+"</b><br>"+escapeHtml(found.before)+"______"+escapeHtml(found.after);
         ul.appendChild(li);
       });
@@ -690,7 +673,7 @@
 
   window.__unit3tut = {
     A:A, B:B, C:C, BANK:BANK,
-    eqAns:eqAns, sameSet:sameSet
+    eqAns:eqAns
   };
 })();
 </script>
